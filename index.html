@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AirLock+ · WACV 2026</title>
+  <meta name="description" content="AirLock+: Scaling UAV-to-Satellite Image Registration for Target Geolocalization and Geospatial Augmented Reality. WACV 2026." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AirLock+: Scaling UAV-to-Satellite Image Registration" />
+  <meta property="og:description" content="Target Geolocalization and Geospatial Augmented Reality — WACV 2026." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top">AirLock+</a>
+      <nav class="nav-links">
+        <a href="#abstract">Abstract</a>
+        <a href="#poster">Poster</a>
+        <a href="#video">Video</a>
+        <a href="#cite">Cite</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="venue">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2026</p>
+        <h1 class="title">
+          AirLock+: Scaling UAV-to-Satellite Image Registration for
+          Target Geolocalization and Geospatial Augmented Reality
+        </h1>
+
+        <div class="authors">
+          <span class="author">
+            <span class="author-name">Zhiyun Deng<sup>1</sup></span>
+            <a class="icon-link" href="https://www.linkedin.com/in/zdeng-utexas/" target="_blank" rel="noopener" aria-label="Zhiyun Deng on LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a class="icon-link" href="https://zhiyundeng.github.io/" target="_blank" rel="noopener" aria-label="Zhiyun Deng website" title="Website">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </span>
+          <span class="author">
+            <span class="author-name">Austin Case<sup>1</sup></span>
+            <a class="icon-link" href="https://www.linkedin.com/in/accase/" target="_blank" rel="noopener" aria-label="Austin Case on LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+          </span>
+          <span class="author">
+            <span class="author-name">Luis Sentis<sup>1,2</sup></span>
+            <a class="icon-link" href="https://www.linkedin.com/in/luis-sentis/" target="_blank" rel="noopener" aria-label="Luis Sentis on LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a class="icon-link" href="https://ae.utexas.edu/person/luis-sentis/" target="_blank" rel="noopener" aria-label="Luis Sentis website" title="Website">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </span>
+        </div>
+
+        <div class="affiliations">
+          <span><sup>1</sup>Human Centered Robotics Laboratory, The University of Texas at Austin</span>
+          <span><sup>2</sup>AIVE AI Systems</span>
+        </div>
+
+        <div class="actions">
+          <a class="btn" href="assets/deng2026airlock%2B.pdf" target="_blank" rel="noopener" aria-label="Paper PDF">
+            <span class="btn-icon">📄</span> Paper
+          </a>
+          <a class="btn" href="https://ieeexplore.ieee.org/abstract/document/11491464" target="_blank" rel="noopener" aria-label="IEEE Xplore">
+            <span class="btn-icon">🔗</span> IEEE Xplore
+          </a>
+          <a class="btn" href="#" target="_blank" rel="noopener" aria-label="Dataset">
+            <span class="btn-icon">🗂️</span> Dataset
+          </a>
+          <a class="btn" href="#poster" aria-label="Poster">
+            <span class="btn-icon">🖼️</span> Poster
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Abstract -->
+    <section id="abstract" class="section">
+      <div class="container container--narrow">
+        <h2>Abstract</h2>
+        <p class="abstract">
+          This paper introduces <strong>AirLock+</strong>, an end-to-end vision system for scalable
+          UAV-to-satellite image registration, enabling two key downstream tasks:
+          <strong>(i) precise target geolocalization</strong> in geodetic coordinates and
+          <strong>(ii) geospatial augmented reality</strong> to elevate situation awareness.
+        </p>
+        <p class="abstract">
+          AirLock+ comprises three modules: a <strong>predictive tracker</strong> first localizes
+          targets in UAV image frames, while a <strong>cross-view image matcher</strong> generates
+          robust UAV-to-satellite homographies that withstand severe domain gaps, outdated satellite
+          imagery, and generalize to unseen environments without finetuning. The resulting
+          pixel-to-world correspondences enable target pixel coordinates to be mapped into geodetic
+          space, yielding continuous trajectory estimates and supporting geospatial augmentation of
+          UAV video feeds.
+        </p>
+        <p class="abstract">
+          Our system achieves an average target localization error of <strong>20.23 m</strong> across
+          <strong>7.8 km</strong> real-world trajectories, demonstrating robustness in high-altitude,
+          oblique-view conditions where existing methods typically fail.
+        </p>
+      </div>
+    </section>
+
+    <!-- Poster -->
+    <section id="poster" class="section section--alt">
+      <div class="container container--narrow">
+        <h2>Poster</h2>
+        <figure class="poster">
+          <a href="assets/poster.pdf" target="_blank" rel="noopener">
+            <img src="assets/poster.png" alt="AirLock+ poster"
+                 onerror="this.closest('figure').classList.add('is-empty')" />
+          </a>
+          <div class="placeholder placeholder--tall">
+            <span>Add your poster image at <code>assets/poster.png</code><br />(and an optional <code>assets/poster.pdf</code> to link the full file)</span>
+          </div>
+          <figcaption>Click the poster to open the full-resolution PDF.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section id="video" class="section">
+      <div class="container container--narrow">
+        <h2>Video</h2>
+        <div class="video-wrap">
+          <!-- Option A: YouTube/Vimeo embed. Replace VIDEO_ID below. -->
+          <iframe
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            title="AirLock+ video"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+
+          <!-- Option B: self-hosted file. Delete the iframe above and uncomment this:
+          <video controls poster="assets/video-poster.jpg">
+            <source src="assets/video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Citation -->
+    <section id="cite" class="section section--alt">
+      <div class="container container--narrow">
+        <h2>BibTeX</h2>
+        <div class="cite-block">
+          <button class="copy-btn" type="button" data-copy>Copy</button>
+          <pre><code id="bibtex">@inproceedings{deng2026airlock+,
+  title={AirLock+: Scaling UAV-to-Satellite Image Registration for Target Geolocalization and Geospatial Augmented Reality},
+  author={Deng, Zhiyun and Case, Austin and Sentis, Luis},
+  booktitle={Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision},
+  pages={3340--3349},
+  year={2026}
+}</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container container--narrow">
+      <p>The University of Texas at Austin · AIVE AI Systems</p>
+      <p class="muted">© 2026 · Website template inspired by clean, minimal research-page design.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Copy BibTeX
+    document.querySelectorAll('[data-copy]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = document.getElementById('bibtex').innerText;
+        navigator.clipboard.writeText(text).then(function () {
+          var prev = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(function () { btn.textContent = prev; }, 1600);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
