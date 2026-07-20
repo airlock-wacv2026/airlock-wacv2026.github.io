@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 500">
+
+  <!-- Far mountain range (distant, pale) -->
+  <path d="M-10,500 L-10,365 L72,225 L172,292 L278,162 L398,255 L522,138 L648,226 L778,105 L908,198 L1038,78 L1158,160 L1282,108 L1402,145 L1450,136 L1450,500 Z"
+        fill="#BFA484" fill-opacity="0.20"/>
+
+  <!-- Near mountain range (closer, more visible) -->
+  <path d="M-10,500 L-10,418 L108,305 L228,365 L358,252 L482,322 L632,205 L758,282 L882,205 L1008,262 L1135,192 L1255,246 L1370,208 L1450,230 L1450,500 Z"
+        fill="#9A7855" fill-opacity="0.22"/>
+
+</svg>
