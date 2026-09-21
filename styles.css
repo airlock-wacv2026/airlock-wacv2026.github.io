@@ -502,6 +502,21 @@ figure.is-empty .placeholder {
   background: var(--accent);
   transform: translateY(-1px);
 }
+.dl-cmd {
+  max-width: 760px;
+  margin-top: 26px;
+}
+.dl-cmd code {
+  display: inline-block;
+  margin-top: 8px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 12.5px;
+  color: var(--brown-dark);
+  overflow-wrap: anywhere;
+}
 
 /* ---------- Citation ---------- */
 .cite-block {

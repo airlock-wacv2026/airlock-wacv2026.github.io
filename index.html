@@ -199,7 +199,8 @@
       <div class="container">
         <h2>Dataset Download</h2>
         <p class="section-desc">
-          All 7 flight sequences captured in Austin, TX with a DJI Air 2S.
+          All 7 flight sequences captured in Austin, TX with a DJI Air 2S, hosted on
+          <a href="https://huggingface.co/datasets/zhiyundeng/AirLock-WACV2026">Hugging Face</a>.
         </p>
 
         <!-- Statistics -->
@@ -238,20 +239,22 @@
                 <li>WGS84 · Zoom level 17</li>
               </ul>
             </div>
-            <a class="dl-btn" href="https://drive.google.com/drive/folders/12uU4puy3W155K9q9mndPQApbbTquJWd-?usp=sharing" aria-label="Download Reference Maps">Download (Google Drive)</a>
+            <a class="dl-btn" href="https://huggingface.co/datasets/zhiyundeng/AirLock-WACV2026/tree/main/reference-map" aria-label="Download Reference Maps">Download (Hugging Face)</a>
           </div>
 
           <div class="dl-card">
             <div class="dl-icon">🚁</div>
             <div class="dl-body">
               <h3 class="dl-title">UAV Aerial Video</h3>
-              <p class="dl-desc">7 sequences of aerial footage from a DJI Air 2S at altitudes ranging 118–452 m AGL, with embedded SRT telemetry and extracted GPS CSV.</p>
+              <p class="dl-desc">7 sequences of aerial footage from a DJI Air 2S at altitudes ranging 118–452 m AGL, with embedded SRT telemetry and extracted GPS CSV. Available as camera-native 2.7K masters and 1080p proxies, each with matching OpenCV camera calibration.</p>
               <ul class="dl-meta">
-                <li>7 sequences · MP4 + CSV + SRT</li>
+                <li>2688×1512 HEVC · DJI_1001–1006</li>
+                <li>1920×1080 H.264 · all 7 sequences</li>
+                <li>Camera calibration · YAML + NPZ + TXT</li>
                 <li>~53 min · 21.5 km total</li>
               </ul>
             </div>
-            <a class="dl-btn" href="https://drive.google.com/drive/folders/1siLGH7pRlemlaYn7nHQdxgnR8hiAZysT?usp=sharing" aria-label="Download UAV Video">Download (Google Drive)</a>
+            <a class="dl-btn" href="https://huggingface.co/datasets/zhiyundeng/AirLock-WACV2026/tree/main/uav-video" aria-label="Download UAV Video">Download (Hugging Face)</a>
           </div>
 
           <div class="dl-card">
@@ -264,7 +267,7 @@
                 <li>Up to 57 km/h vehicle speed</li>
               </ul>
             </div>
-            <a class="dl-btn" href="https://drive.google.com/drive/folders/14EJqwBt1jj6MYsARJGB6YUgGiL8wHx6P?usp=sharing" aria-label="Download Vehicle Video">Download (Google Drive)</a>
+            <a class="dl-btn" href="https://huggingface.co/datasets/zhiyundeng/AirLock-WACV2026/tree/main/vehicle-video" aria-label="Download Vehicle Video">Download (Hugging Face)</a>
           </div>
 
           <div class="dl-card">
@@ -277,9 +280,13 @@
                 <li>Drone + vehicle · ~60 Hz</li>
               </ul>
             </div>
-            <a class="dl-btn" href="https://drive.google.com/drive/folders/1J4G1GL5RUrr-cB5ZVzlccLoxPqvrfjF_?usp=sharing" aria-label="Download Synchronized GPS">Download (Google Drive)</a>
+            <a class="dl-btn" href="https://huggingface.co/datasets/zhiyundeng/AirLock-WACV2026/tree/main/gps" aria-label="Download Synchronized GPS">Download (Hugging Face)</a>
           </div>
         </div>
+        <p class="section-desc dl-cmd">
+          Or pull the whole dataset from the command line:
+          <code>hf download zhiyundeng/AirLock-WACV2026 --repo-type dataset --local-dir AirLock</code>
+        </p>
         <p class="section-desc dataset-contact">
           Please don&rsquo;t hesitate to reach out to Zhiyun Deng at
           <a href="mailto:zdeng@utexas.edu">zdeng@utexas.edu</a> if you have any questions about the dataset.
